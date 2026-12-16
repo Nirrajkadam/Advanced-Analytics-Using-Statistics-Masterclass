@@ -74,3 +74,4 @@ This workspace contains a **Smart Study Web App** built locally. It operates com
    * **CLT Simulator**: Set sample sizes dynamically and watch the sampling distribution converge visually into a normal bell curve in real-time.
    * **Statistical Calculator**: Input custom lists of numbers to calculate the Mean, Variance, Standard Deviation, and run a **One-Sample T-Test** instantly!
    * **Placement Quiz Cards**: Practice statistics MCQs and interview questions.
+
